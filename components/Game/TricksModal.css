@@ -1,0 +1,39 @@
+.tricks-modal .modal-body {
+  text-align: center;
+}
+
+.tricks-info {
+  margin-bottom: 20px;
+}
+
+.tricks-info p {
+  margin-bottom: 10px;
+}
+
+.tricks-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.trick-button {
+  padding: 15px;
+  border: 1px solid #444;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.trick-button:hover {
+  background-color: #444;
+}
+
+.trick-button.selected {
+  background-color: #4CAF50;
+  border-color: #4CAF50;
+}

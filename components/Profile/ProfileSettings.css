@@ -1,0 +1,92 @@
+.profile-settings {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.settings-header h1 {
+  color: #4CAF50;
+}
+
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.settings-section {
+  background-color: #2d2d2d;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.settings-section h2 {
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.settings-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.settings-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background-color: #1a1a1a;
+  border-radius: 5px;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.settings-link:hover {
+  background-color: #444;
+}
+
+.settings-link.active {
+  background-color: #4CAF50;
+}
+
+.link-icon {
+  font-size: 24px;
+  width: 40px;
+  text-align: center;
+}
+
+.link-content h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.link-content p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  color: #888;
+}
+
+.preferences {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.preference-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.preference-item label {
+  cursor: pointer;
+}
+
+.about-info {
+  color: #888;
+}

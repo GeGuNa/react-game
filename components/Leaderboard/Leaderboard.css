@@ -1,0 +1,105 @@
+.leaderboard {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.leaderboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.leaderboard-header h1 {
+  color: #4CAF50;
+}
+
+.leaderboard-filters select {
+  padding: 8px 15px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background-color: #1a1a1a;
+  color: #fff;
+  cursor: pointer;
+}
+
+.leaderboard-content {
+  background-color: #2d2d2d;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leaderboard-table {
+  width: 100%;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px 100px 100px;
+  background-color: #1a1a1a;
+  padding: 15px;
+  font-weight: bold;
+  color: #888;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px 100px 100px;
+  padding: 15px;
+  border-bottom: 1px solid #444;
+  align-items: center;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.cell-rank {
+  text-align: center;
+}
+
+.rank-icon {
+  font-size: 24px;
+}
+
+.cell-player {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.player-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.player-name {
+  font-weight: bold;
+}
+
+.cell-games,
+.cell-wins,
+.cell-losses,
+.cell-winrate {
+  text-align: center;
+}
+
+.no-leaderboard {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}

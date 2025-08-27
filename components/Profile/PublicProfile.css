@@ -1,0 +1,104 @@
+.public-profile {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  padding: 30px;
+  background-color: #2d2d2d;
+  border-radius: 10px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #4CAF50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 48px;
+}
+
+.profile-info h1 {
+  margin: 0 0 10px 0;
+  color: #4CAF50;
+}
+
+.profile-username {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.member-since {
+  color: #888;
+  font-size: 14px;
+}
+
+.profile-stats {
+  margin-bottom: 40px;
+}
+
+.profile-stats h2 {
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: #2d2d2d;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #888;
+  font-size: 14px;
+}
+
+.profile-activity {
+  background-color: #2d2d2d;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.profile-activity h2 {
+  margin-bottom: 20px;
+  color: #4CAF50;
+}
+
+.activity-list {
+  color: #888;
+}
